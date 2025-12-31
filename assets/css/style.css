@@ -1,0 +1,227 @@
+﻿/* === التنسيق العام === */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+.centered {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.card {
+    background: white;
+    border-radius: 25px;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+/* === صفحة البداية === */
+.landing-page {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e0e5ec 100%);
+}
+
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ff9ff3;
+    margin-bottom: 20px;
+}
+
+.name-title {
+    font-size: 3.2em;
+    font-weight: bold;
+    background: linear-gradient(to right, #4b6cb7, #182848);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Brush Script MT', cursive;
+    margin: 10px 0;
+}
+
+.emojis {
+    font-size: 2em;
+    margin: 15px 0;
+}
+
+.tagline {
+    font-size: 1.2em;
+    color: #555;
+    margin: 15px 0;
+}
+
+/* === صفحة الدخول === */
+.login-page {
+    background: #1a1a2e;
+    color: white;
+}
+
+.title {
+    font-size: 2.5em;
+    color: #ff4757;
+    margin-bottom: 10px;
+}
+
+.year-btn {
+    background: linear-gradient(to right, #ff6b6b, #c44569);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.tree {
+    font-size: 4em;
+    margin: 15px 0;
+}
+
+input {
+    background: rgba(255,255,255,0.1);
+    border: 2px solid #ff9ff3;
+    border-radius: 10px;
+    padding: 12px;
+    width: 80%;
+    max-width: 300px;
+    color: white;
+    font-size: 1.1em;
+    margin: 10px 0;
+    text-align: center;
+}
+
+input::placeholder {
+    color: #ddd;
+}
+
+.login-btn {
+    background: linear-gradient(to right, #f368e0, #e84393);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* === صفحة المحتوى === */
+.content-page {
+    background: #f8f9fa;
+}
+
+.header {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.header h1 {
+    font-size: 1.5em;
+    margin-bottom: 8px;
+}
+
+.music {
+    font-size: 1.8em;
+    margin: 10px 0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.photo-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.photo-card:hover {
+    transform: scale(1.03);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.photo-card h3 {
+    padding: 10px;
+    color: #e84393;
+    font-size: 1em;
+}
+
+.back-btn {
+    margin-top: 20px;
+    background: linear-gradient(to right, #4b6cb7, #182848);
+}
+
+/* === صفحة الرسالة === */
+.message-page {
+    background: #fdf2f8;
+}
+
+.message-card {
+    padding: 25px;
+}
+
+.heart {
+    font-size: 2.2em;
+    margin: 15px 0;
+}
+
+.message {
+    line-height: 1.8;
+    font-size: 1.1em;
+    color: #222;
+    margin: 20px 0;
+}
+
+/* === الأزرار العامة === */
+.btn {
+    display: inline-block;
+    background: linear-gradient(to right, #ff9ff3, #f368e0);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* === للهواتف الصغيرة === */
+@media (max-width: 600px) {
+    .name-title { font-size: 2.5em; }
+    .title { font-size: 2em; }
+    .gallery { grid-template-columns: 1fr; }
+}
